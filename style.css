@@ -1,0 +1,91 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Basis */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #0B0D12;  
+  color: #F2F4F8;        
+  line-height: 1.6;
+}
+
+/* Header */
+header {
+  text-align: center;
+  padding: 3rem 1rem;
+  background: #151922;   
+  border-bottom: 1px solid #222838;
+}
+
+header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+  color: #ff9ad5; 
+}
+
+header p {
+  color: #d1d2d3;      
+}
+
+/* Layout */
+main {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+  display: grid;
+  gap: 1.5rem;
+}
+
+/* Cards */
+.card {
+  background: #151922;  
+  padding: 1.5rem;
+  border-radius: 14px;
+  border: 1px solid #222838;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.4);
+  border-color: #2a3142;
+}
+
+.card h2 {
+  margin-bottom: 1rem;
+  color: #ff9ad5;    
+}
+
+/* Lists */
+ul {
+  padding-left: 1.2rem;
+}
+
+li {
+  margin-bottom: 0.5rem;
+  color: #F2F4F8;
+}
+
+/* Links */
+a {
+  color: #ff9ad5;      
+  text-decoration: none;
+  transition: all 0.2s ease;
+  border-bottom: 1px solid transparent;
+}
+
+a:hover {
+  color: #FF4D2E;       
+  border-bottom: 1px solid #FF4D2E;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 2rem;
+  color: #9AA4B2;
+}
